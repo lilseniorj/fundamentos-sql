@@ -17,7 +17,7 @@
 
 ### Fundamentos y modelado
 - [x] 1. ¿Para qué sirven las bases de datos?
-- [ ] 2. Conoce TiendaLatam (10:07)
+- [x] 2. Conoce TiendaLatam (10:07)
 - [ ] 3. Entidades, atributos y conexiones (09:35)
 - [ ] 4. Tipos de relaciones entre tablas (06:53)
 - [ ] 5. Diagrama ER con notación crow's foot (07:42)
