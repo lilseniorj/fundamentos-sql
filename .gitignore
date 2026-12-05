@@ -1,0 +1,5 @@
+.DS_Store
+.env
+# Material de Platzi y del profe: solo local, no se redistribuye
+material-profe/*
+!material-profe/LEEME.md
